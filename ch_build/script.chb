@@ -1,0 +1,4 @@
+program_name = something
+compiler     = gcc
+linker_flag  = -Wall, -Wextra
+library_flag = -lm, -lSDL2
